@@ -39,6 +39,10 @@
   letter-spacing: 0.02em;
 }
 
+.footer-social {
+  margin-right: auto;
+}
+
 .footer-social-list {
   display: flex;
   gap: 16px;
@@ -69,10 +73,6 @@
   fill: var(--color-light);
 }
 
-.footer-subscribe {
-  margin-left: 80px;
-}
-
 .subscribe-form {
   display: flex;
   gap: 24px;
@@ -89,7 +89,7 @@
   background-color: transparent;
   font-family: inherit;
   font-size: 12px;
-  line-height: 2;
+  line-height: 1.17;
   letter-spacing: 0.04em;
   box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.15);
   transition: border-color var(--transition-duration) var(--timing-function);
@@ -100,7 +100,7 @@
 }
 
 .subscribe-input:focus {
-  border-color: var(--color-accent);
+  border-color: #31d0aa;
 }
 
 .subscribe-button {
@@ -127,7 +127,7 @@
 
 .subscribe-button:hover,
 .subscribe-button:focus {
-  background-color: var(--color-accent-hover);
+  background-color: #31d0aa;
 }
 
 .subscribe-icon {
